@@ -18,14 +18,6 @@ export default function RootLayout() {
           gestureDirection: "horizontal",
           gestureEnabled: true,
         }} />
-      <Stack.Screen
-        name="doctor-login"
-        options={{
-          animation: "fade_from_bottom",
-          gestureDirection: "vertical",
-          gestureEnabled: true,
-        }}
-      />
     </Stack>
   );
 }
